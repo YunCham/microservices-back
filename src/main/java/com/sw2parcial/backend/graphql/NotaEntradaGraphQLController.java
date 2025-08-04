@@ -74,7 +74,7 @@ public class NotaEntradaGraphQLController {
                     saved.getFecha().toString());
 
             HttpRequest request = HttpRequest.newBuilder()
-                    .uri(URI.create("https://microservicio-blockchain-production.up.railway.app/notas/registrar"))
+                    .uri(URI.create("https://microservices-blockchani.onrender.com/notas/registrar"))
                     .header("Content-Type", "application/json")
                     .POST(HttpRequest.BodyPublishers.ofString(jsonBody))
                     .build();
@@ -115,7 +115,7 @@ public class NotaEntradaGraphQLController {
         return true;
     }
 
-    private final WebClient webClient = WebClient.create("https://microservicio-blockchain-production.up.railway.app"); 
+    private final WebClient webClient = WebClient.create("https://microservices-blockchani.onrender.com");
 
     private void registrarEnBlockchain(NotaEntrada nota) {
         NotaEntradaBlockchainDTO dto = new NotaEntradaBlockchainDTO();
