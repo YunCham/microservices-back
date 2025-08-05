@@ -18,6 +18,8 @@ public class WebConfig implements WebMvcConfigurer {
         registry.addMapping("/graphql")
                 .allowedOrigins(
                     "http://localhost:4200",
+                    "https://agente-ia-96g4.onrender.com",
+                    "https://front-crm-theta.vercel.app/",
                     "https://sw2-par2-front.vercel.app/"
                 )
                 .allowedMethods("GET", "POST", "OPTIONS")
